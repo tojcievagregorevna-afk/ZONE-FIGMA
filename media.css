@@ -1,0 +1,12 @@
+/* ноутбук үчүн
+@media (max-width: 1200px) {
+} */
+/* планшет үчүн */
+@media (max-width: 992px) {
+}
+/* кичине планшет */
+@media (max-width: 768px) {
+}
+/* телефон үчүн */
+@media (max-width: 480px) {
+}
